@@ -1,0 +1,12 @@
+# Dependencies for the Databricks RAG pipeline.
+# On Databricks these are installed inside the notebook via the %pip cell at the
+# top of rag_pipeline.py. This file mirrors them for local runs / reproducibility.
+#
+# PySpark and Delta are provided by the Databricks runtime and are NOT listed
+# here. Install pyspark + delta-spark only if you want to run outside Databricks.
+
+azure-storage-blob==12.*      # read the corpus from Azure Blob Storage
+sentence-transformers==3.*    # all-MiniLM-L6-v2 embeddings, CPU-friendly
+openai==1.*                   # grounded answer generation
+numpy                         # cosine similarity fallback
+pypdf                         # optional: PDF text extraction

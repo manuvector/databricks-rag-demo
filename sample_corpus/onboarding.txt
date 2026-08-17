@@ -1,0 +1,26 @@
+Onboarding-Leitfaden fuer neue Mitarbeitende der Musterfirma GmbH
+
+Synthetisches Beispieldokument fuer eine RAG-Demo.
+
+Erster Tag
+Am ersten Tag meldet man sich um 9:30 Uhr am Empfang. Dort werden der
+Mitarbeiterausweis und das Laptop ausgehaendigt. Die IT-Abteilung richtet die
+Zugaenge zu E-Mail, Zeiterfassung und Cloud-Umgebung ein.
+
+Erste Woche
+In der ersten Woche findet ein Willkommensgespraech mit der Fuehrungskraft
+statt sowie eine Einfuehrung in die wichtigsten internen Werkzeuge. Ein
+Pate oder eine Patin aus dem Team steht fuer Fragen zur Verfuegung.
+
+Pflichtschulungen
+Innerhalb der ersten 30 Tage sind die Online-Schulungen zu Datenschutz und
+IT-Sicherheit verpflichtend abzuschliessen. Der Nachweis erfolgt automatisch
+im Lernportal.
+
+Probezeit
+Die Probezeit betraegt sechs Monate. Nach drei Monaten gibt es ein
+strukturiertes Zwischengespraech zum gegenseitigen Feedback.
+
+Ansprechpartner
+Bei organisatorischen Fragen hilft die Personalabteilung, bei technischen
+Fragen der IT-Support ueber das interne Ticketsystem.

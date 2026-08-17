@@ -1,0 +1,28 @@
+Homeoffice-Richtlinie der Musterfirma GmbH
+
+Gueltig ab 1. Januar 2026. Diese Richtlinie ist ein synthetisches Beispiel-
+dokument fuer eine RAG-Demo und beschreibt keine reale Firma.
+
+1. Anspruch
+Alle unbefristet angestellten Mitarbeitenden koennen nach Ablauf der
+Probezeit bis zu drei Tage pro Woche im Homeoffice arbeiten. Die genaue
+Aufteilung wird mit der direkten Fuehrungskraft abgestimmt.
+
+2. Kernarbeitszeit
+Auch im Homeoffice gilt die Kernarbeitszeit von 10:00 bis 15:00 Uhr. In
+diesem Zeitfenster muessen Mitarbeitende erreichbar sein und an geplanten
+Besprechungen teilnehmen.
+
+3. Ausstattung
+Die Firma stellt Laptop und Headset. Ein Zuschuss von bis zu 300 Euro fuer
+einen ergonomischen Buerostuhl kann einmalig pro zwei Jahre beantragt werden.
+Der Antrag laeuft ueber das interne Beschaffungsportal.
+
+4. Datenschutz
+Firmendokumente duerfen nur auf verschluesselten Firmengeraeten bearbeitet
+werden. Die Nutzung privater Rechner fuer vertrauliche Daten ist untersagt.
+Bildschirme sind bei Abwesenheit zu sperren.
+
+5. Erstattung von Kosten
+Internetkosten werden pauschal mit 20 Euro pro Monat erstattet, sofern an
+mindestens acht Tagen im Monat im Homeoffice gearbeitet wurde.

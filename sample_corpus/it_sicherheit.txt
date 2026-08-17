@@ -1,0 +1,30 @@
+IT-Sicherheitsrichtlinie der Musterfirma GmbH
+
+Synthetisches Beispieldokument fuer eine RAG-Demo.
+
+Passwoerter
+Passwoerter muessen mindestens zwoelf Zeichen lang sein und Gross- und
+Kleinbuchstaben, Ziffern sowie ein Sonderzeichen enthalten. Sie werden im
+firmenweiten Passwortmanager gespeichert und nicht mehrfach verwendet.
+
+Zwei-Faktor-Authentifizierung
+Fuer alle geschaeftskritischen Systeme, insbesondere E-Mail, VPN und die
+Cloud-Umgebung, ist die Zwei-Faktor-Authentifizierung verpflichtend.
+
+Umgang mit E-Mails
+Verdaechtige E-Mails, insbesondere unerwartete Anhaenge oder Links, werden
+nicht geoeffnet, sondern ueber den Button "Phishing melden" an die
+IT-Abteilung weitergeleitet.
+
+Geraete und Updates
+Firmengeraete installieren Sicherheitsupdates automatisch. Das Deaktivieren
+von Updates oder der Festplattenverschluesselung ist nicht gestattet.
+
+Vorfaelle
+Sicherheitsvorfaelle, etwa der Verlust eines Geraets oder ein moeglicher
+Datenabfluss, sind unverzueglich an das Security-Team unter der internen
+Notfallnummer zu melden.
+
+Cloud-Daten
+Vertrauliche Daten werden ausschliesslich in den freigegebenen, verschluesselten
+Cloud-Speichern abgelegt. Das Kopieren auf private USB-Sticks ist untersagt.

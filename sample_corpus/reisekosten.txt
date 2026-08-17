@@ -1,0 +1,26 @@
+Reisekostenrichtlinie der Musterfirma GmbH
+
+Synthetisches Beispieldokument fuer eine RAG-Demo.
+
+Geltungsbereich
+Diese Richtlinie gilt fuer alle dienstlich veranlassten Reisen im In- und
+Ausland.
+
+Verkehrsmittel
+Bahnreisen werden in der zweiten Klasse erstattet, ab einer einfachen Strecke
+von vier Stunden ist die erste Klasse zulaessig. Fluege werden in der
+Economy-Klasse gebucht. Die Nutzung des privaten Pkw wird mit 30 Cent pro
+gefahrenem Kilometer erstattet.
+
+Uebernachtung
+Hotelkosten werden bis zu einem Satz von 120 Euro pro Nacht im Inland und
+150 Euro im Ausland uebernommen. Hoehere Kosten muessen vorab genehmigt werden.
+
+Verpflegungsmehraufwand
+Bei einer Abwesenheit von mehr als acht Stunden werden 14 Euro erstattet, bei
+ganztaegiger Abwesenheit 28 Euro. Werden Mahlzeiten vom Hotel oder Veranstalter
+gestellt, wird die Pauschale entsprechend gekuerzt.
+
+Abrechnung
+Reisekostenabrechnungen sind innerhalb von 30 Tagen nach Reiseende mit allen
+Belegen ueber das Finanzportal einzureichen.
